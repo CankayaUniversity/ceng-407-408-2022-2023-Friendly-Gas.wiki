@@ -6,6 +6,17 @@
 
 ***
 
+### **SIMILAR WORKS**
+
+***
+1. **GEICO**
+> The main purpose of GEICO is to provide insurance on people's vehicles, homes, goods, boats and businesses. In addition, according to the location you enter (only America), it lists the gas prices of the gas stations around that location.
+2. **AAA GAS PRICES**
+> The AAA Gas Price lists the average gasoline prices in the states to people living in the United States. In addition, it is a site that shares news about gasoline in America. 
+3. **TO COMPARE OTHER PROJECTS**
+> ![Ekran Resmi 2022-11-10 16 59 12](https://user-images.githubusercontent.com/59182323/201123664-82b81a67-90e4-450f-84a4-39c865e6289c.png)
+
+
 ### **TOOLS**
 
 ***
