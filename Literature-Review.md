@@ -46,20 +46,6 @@ In addition, it follows the traditional "road atlas" paradigm. online map servic
 
 > The main purpose here is for the user to share their own information (such as location, price, gas purchased) on the web page while searching or after searching. A good marketing strategy will also be needed to direct the user to share this information. One of the methods that can be used to obtain this is to share the picture of the gas payment receipt with the site. With these methods, both the current location and working condition of the gas station and the gas prices are transferred to the site database.
 
-[1] Stone, D., Jarrett, C., Woodroffe, M., & Minocha, S. (2005). User interface design and evaluation. Elsevier.p34
-
-[2] Butler, J., Lidwell, W., & Holden, K. (2003). Universal principles of design (p. 216). Gloucester, MA, USA, 2010, 112–113.: Rockport publishers.
-
-[3] Erle, S., Gibson, R., & Walsh, J. (2005). Mapping hacks: tips & tools for electronic cartography. " O'Reilly Media, Inc.".p59
-
-[4] Campbell, J. E., & Shin, M. (2011). Essentials of geographic information systems.  saylor. org/books/.p18 
-
-[5] Harmon, J. E., & Anderson, S. J. (2003). The design and implementation of geographic information systems. John Wiley & Sons.
-
-[6] Han, S., Gupta, S., & Lehmann, D. R. (2001). Consumer price sensitivity and price thresholds. Journal of retailing, 77(4), 435-456.
-
-[7] Li, H. (2011). The interactive web: Toward a new discipline. Journal of Advertising research, 51(1 50th Anniversary Supplement), 13-26.
-
 ### **SIMILAR WORKS**
 
 ***
@@ -107,3 +93,21 @@ In addition, it follows the traditional "road atlas" paradigm. online map servic
 > * Top 5 OEMs using Java ME
 
 > * All Blu-ray disc players use Java
+
+### **REFERANCES**
+
+***
+
+[1] Stone, D., Jarrett, C., Woodroffe, M., & Minocha, S. (2005). User interface design and evaluation. Elsevier.p34
+
+[2] Butler, J., Lidwell, W., & Holden, K. (2003). Universal principles of design (p. 216). Gloucester, MA, USA, 2010, 112–113.: Rockport publishers.
+
+[3] Erle, S., Gibson, R., & Walsh, J. (2005). Mapping hacks: tips & tools for electronic cartography. " O'Reilly Media, Inc.".p59
+
+[4] Campbell, J. E., & Shin, M. (2011). Essentials of geographic information systems.  saylor. org/books/.p18 
+
+[5] Harmon, J. E., & Anderson, S. J. (2003). The design and implementation of geographic information systems. John Wiley & Sons.
+
+[6] Han, S., Gupta, S., & Lehmann, D. R. (2001). Consumer price sensitivity and price thresholds. Journal of retailing, 77(4), 435-456.
+
+[7] Li, H. (2011). The interactive web: Toward a new discipline. Journal of Advertising research, 51(1 50th Anniversary Supplement), 13-26.
