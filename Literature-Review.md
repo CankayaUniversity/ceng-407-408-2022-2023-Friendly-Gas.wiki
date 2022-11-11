@@ -27,7 +27,7 @@ When it comes to Principles of Universal Design, many different issues may come 
 Regardless of the body size, posture or mobility of the user, the appropriate size and space should be provided for approach, access, manipulation and use [1].
 
 
-   **3.2 	Location Information**
+###    3.2 	Location Information
 
 Global Positioning System (GPS) is the network of satellites orbitting the earth, transmitting signals from which latitude and longitude can be obtained with GPS units. With the advent of the global positioning system (GPS), determining the location of almost any object on the earth's surface has become relatively simple and straightforward. Erle et al [[3]](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Friendly-Gas/wiki/Literature-Review/_edit#_3_FRIENDLY_GAS) in their books on electronic cartography, they have examined the geographic positioning system in particular in detail. GPS technology consists of a constellation of twenty-four satellites orbiting the earth, located in different positions and constantly transmitting time signals.
 To determine the position of any object on Earth, earth-based GPS units (e.g. Mobile devices, car navigation systems, mobile phones) receive signals from at least three of these twenty-four satellites in orbit around the earth and determine the location by using the method of triangulating this information. Any type of system that uses GPS uses the geographic coordinate system (GCS) to determine its location. The GPS system was originally developed by the United States Department of Defense for military purposes, but later GPS became a wide variety of commercial and scientific uses and moved away from purely military use.
