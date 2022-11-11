@@ -53,7 +53,7 @@ The main purpose here is for the user to share their own information (such as lo
 
 [3] Erle, S., Gibson, R., & Walsh, J. (2005). Mapping hacks: tips & tools for electronic cartography. " O'Reilly Media, Inc.".p59
 
-[4] Campbell, J. E., & Shin, M. (2011). Essentials of geographic information systems. https://www. saylor. org/books/.p18 
+[4] Campbell, J. E., & Shin, M. (2011). Essentials of geographic information systems.  saylor. org/books/.p18 
 
 [5] Harmon, J. E., & Anderson, S. J. (2003). The design and implementation of geographic information systems. John Wiley & Sons.
 
