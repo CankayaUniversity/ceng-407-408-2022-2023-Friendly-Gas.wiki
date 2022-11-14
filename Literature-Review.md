@@ -111,3 +111,10 @@ In addition, it follows the traditional "road atlas" paradigm. online map servic
 [6] Han, S., Gupta, S., & Lehmann, D. R. (2001). Consumer price sensitivity and price thresholds. Journal of retailing, 77(4), 435-456.
 
 [7] Li, H. (2011). The interactive web: Toward a new discipline. Journal of Advertising research, 51(1 50th Anniversary Supplement), 13-26.
+[8] gasprices.aaa.com
+[9] www.geico.com/save/local-gas-prices/
+[10] www.alastyr.com/blog/react-nedir-react-nasil-calisir/
+[11] veriakademi.com/java-ne-ise-yarar
+[12] www.webtekno.com/java-nedir-ne-ise-yarar-h121102.html
+
+
