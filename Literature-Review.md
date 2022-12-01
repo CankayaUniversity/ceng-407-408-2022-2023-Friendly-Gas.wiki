@@ -1,6 +1,6 @@
 ### **ABSTRACT**
 
-***
+n today's world everything is digital what we eat what we buy what we want people do everything on digital platforms and our grup while we were looking for the projects for our 407 and 408 classes we just think why isn’t there anything about gas prices or for the saving about the road you choose with the most efficient and most cheapest way. After we think that we started to researching about applications or websites that includes these types of features. After our researching stage we didn’t found anything special about these features and we decided to go with the website which we will create and includes these features in our project.
 
 ### **INTRODUCTION**
 
