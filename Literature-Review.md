@@ -4,8 +4,7 @@ In today's world everything is digital what we eat what we buy what we want peop
 
 ### **INTRODUCTION**
 
-***
-
+This section is to introduce the main subject of the project.Firstly all details about the application will be given details in here  after the things we use in this project which we learn in the studies we learned and projects which we did and finally we will give information about similar apps or websites which we have found while we are searching for the project.In todays Turkey gas prices are a valid problem for every person living in our country and we think for a solution about that unfortunately not an exact solution.Our website will be creating most cheap and effective road for the places you will go but in todays world it will be shown the most expensive and different quality gas prices between every gas station and brand.
 ### **FRIENDLY GAS CONCEPT**
 
 ***
