@@ -21,4 +21,8 @@
 > Since our system is a website, the data required for the system will be automatically provided by the GOOGLE API by using the necessary website tools. GOOGLE API is the APIs that Google provides to us to retrieve data from Google's applications or websites. The GOOGLE API will help us obtain maps, location and petrol station data that will be required on our site.
 # **3.1.4 Communications Interfaces**
 > Although the system does not seem very complicated because our system does not have many interfaces, the services running on the back of the system are of great importance. Because these services take part in almost all the functioning of the system. If one of these services fails, interaction with the user may also be problematic.
+# **3.2. Detailed Description of Functional Requirements**
 
+***
+
+# **3.2.1 Use Case**
