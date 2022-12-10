@@ -39,7 +39,20 @@ GAS INFO | Represents gas prices and location of petrol stations.
 GOOGLE API | Represents Google data.
 
 </html>
+
 # **3.2.2 Use Case Diagram**
 
 ![Ekran Resmi 2022-12-10 19 24 21](https://user-images.githubusercontent.com/59182323/206864910-faab16d2-26d0-48ea-a20b-34dc3139b097.png)
 
+# **3.2.3 Use Cases**
+# **3.2.3.1 Maps**
+![Ekran Resmi 2022-12-10 19 35 57](https://user-images.githubusercontent.com/59182323/206865348-76eeffff-027e-4779-8738-4b1e286b7cfa.png)
+
+# **3.2.3.2 Location Info**
+![Ekran Resmi 2022-12-10 19 37 47](https://user-images.githubusercontent.com/59182323/206865417-a1248ebd-11d8-4541-aeeb-7494fbe75313.png)
+
+# **3.2.3.3 Gas Info**
+![Ekran Resmi 2022-12-10 19 39 07](https://user-images.githubusercontent.com/59182323/206865460-c03e725d-9225-4702-9cbc-a092e0c0dcf1.png)
+
+# **3.2.3.4 Google API**
+![Ekran Resmi 2022-12-10 19 39 57](https://user-images.githubusercontent.com/59182323/206865518-83f599bf-6183-4481-a9ee-0428d221e3d0.png)
