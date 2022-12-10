@@ -40,4 +40,5 @@ GOOGLE API | Represents Google data.
 
 </html>
 # **3.2.2 Use Case Diagram**
-![Blank diagram](https://user-images.githubusercontent.com/59182323/206864682-15313c8b-28fb-4f14-8f4d-423bd883f6f0.png)
+![Blank diagram](https://user-images.githubusercontent.com/59182323/206864820-5decd595-65e8-4cdd-b249-efe10b6d5c5e.jpeg)
+
