@@ -14,18 +14,12 @@
 
 # **2.3 Overview Requirements**
 > 
--To use this website, users must have access to a computer, Tablet or a phone and those devices to the Internet.
-
--Users do not need to be registered to enter the site.
-
--In order to use this site in the most effective way, the user must know English.
-
--The user's location information must be turned on when using the site and must allow sharing this location information with the site.
-
--the user must enter the address of the place they want to go to the site
-
+- To use this website, users must have access to a computer, Tablet or a phone and those devices to the Internet.
+- Users do not need to be registered to enter the site.
+- In order to use this site in the most effective way, the user must know English.
+- The user's location information must be turned on when using the site and must allow sharing this location information with the site.
+- the user must enter the address of the place they want to go to the site
 - user can select fuel type
-
 - the user can select the preferred brand
 
 ***
