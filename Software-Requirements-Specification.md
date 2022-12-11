@@ -18,7 +18,16 @@ In our time when the internet is used intensively, almost every need can be done
 
 
 # **2.2 Product Functions**
->In order to access this website, the user will first search by entering the site name information from the web browser and click on the link that comes as a result of the search to access the site.After accessing the site, the site will automatically send the user a request for permission to use the data information.After allowing the user to follow his current location as long as he is on the site page, the site will open a section asking the user for the type of fuel, depending on his preference, and the user will be able to select one or more fuel types in this section.After this choice of the user, the site will open a window with the fuel brands that this user may prefer, and the user can mark the fuel brand that he/she prefers and that he/she constantly uses, or one or more brands that he/she may prefer.If the user does not mark any brand, it will be considered that all brands have been selected. After these stages, if the user's location is centered on the map and the place he wants to go is entered, if no place is entered in this direction, the prices of the fuel stations and their products within a hundred kilometers of each direction will be seen on the map.
+>
+In order to access this website, the user will first search by entering the site name information from the web browser and click on the link that comes as a result of the search to access the site. 
+
+After accessing the site, the site will automatically send the user a request for permission to use the data information. 
+
+After allowing the user to follow his current location as long as he is on the site page, the site will open a section asking the user for the type of fuel, depending on his preference, and the user will be able to select one or more fuel types in this section. 
+
+After this choice of the user, the site will open a window with the fuel brands that this user may prefer, and the user can mark the fuel brand that he/she prefers and that he/she constantly uses, or one or more brands that he/she may prefer.
+
+If the user does not mark any brand, it will be considered that all brands have been selected. After these stages, if the user's location is centered on the map and the place he wants to go is entered, if no place is entered in this direction, the prices of the fuel stations and their products within a hundred kilometers of each direction will be seen on the map.
 
 # **2.3 Overview Requirements**
 > 
