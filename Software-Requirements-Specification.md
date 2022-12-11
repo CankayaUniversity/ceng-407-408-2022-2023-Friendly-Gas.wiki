@@ -7,7 +7,8 @@
 ***
 # **2.1. Product Perspective**
 
-> In our time when the internet is used intensively, almost every need can be done from the internet. While using the internet, whether it is a shopping, daily data or how to reach any place, it is useful from internet sites. When accessing any website, the desired information can be accessed in a very short time by entering a few data suitable for the purpose. Today, when commercial competition is intense, individuals want to find cheaper places to buy the things they want via the internet. 
+> 
+In our time when the internet is used intensively, almost every need can be done from the internet. While using the internet, whether it is a shopping, daily data or how to reach any place, it is useful from internet sites. When accessing any website, the desired information can be accessed in a very short time by entering a few data suitable for the purpose. Today, when commercial competition is intense, individuals want to find cheaper places to buy the things they want via the internet. 
 
  Within the scope of this project, the main purpose is to provide visual information that will enable the user to find the most suitable place for the price of a particular product. The site within the scope of the project is gasoline or diesel, which is the basic need of transportation, which is one of the most widely used commercial needs today. The abundance of vehicles for both commercial and individual use and the constant need for fuel of these vehicles make the need for information about fuel prices permanent. 
 
