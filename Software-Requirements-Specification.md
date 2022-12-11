@@ -22,6 +22,13 @@
 - user can select fuel type
 - the user can select the preferred brand
 
+# **2.4 Constraints**
+>
+- the accessibility and usability of websites and web applications for older people are not exist
+- for the people who has hearing or vision declines, there are no transcripts, captions, and low background sound.
+- updating of fuel prices with instant change in data warehouses of rapid current change.
+
+
 ***
 
 # **3. REQUIREMENTS SPECIFICATION**
