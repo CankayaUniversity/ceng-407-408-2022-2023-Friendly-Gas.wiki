@@ -7,8 +7,8 @@
 ***
 # **2.1. Product Perspective**
 
-> 
-In our time when the internet is used intensively, almost every need can be done from the internet. While using the internet, whether it is a shopping, daily data or how to reach any place, it is useful from internet sites. When accessing any website, the desired information can be accessed in a very short time by entering a few data suitable for the purpose. Today, when commercial competition is intense, individuals want to find cheaper places to buy the things they want via the internet. 
+ 
+> In our time when the internet is used intensively, almost every need can be done from the internet. While using the internet, whether it is a shopping, daily data or how to reach any place, it is useful from internet sites. When accessing any website, the desired information can be accessed in a very short time by entering a few data suitable for the purpose. Today, when commercial competition is intense, individuals want to find cheaper places to buy the things they want via the internet. 
 
  Within the scope of this project, the main purpose is to provide visual information that will enable the user to find the most suitable place for the price of a particular product. The site within the scope of the project is gasoline or diesel, which is the basic need of transportation, which is one of the most widely used commercial needs today. The abundance of vehicles for both commercial and individual use and the constant need for fuel of these vehicles make the need for information about fuel prices permanent. 
 
@@ -18,8 +18,8 @@ In our time when the internet is used intensively, almost every need can be done
 
 
 # **2.2 Product Functions**
->
-In order to access this website, the user will first search by entering the site name information from the web browser and click on the link that comes as a result of the search to access the site. 
+
+> In order to access this website, the user will first search by entering the site name information from the web browser and click on the link that comes as a result of the search to access the site. 
 
 After accessing the site, the site will automatically send the user a request for permission to use the data information. 
 
@@ -30,8 +30,8 @@ After this choice of the user, the site will open a window with the fuel brands 
 If the user does not mark any brand, it will be considered that all brands have been selected. After these stages, if the user's location is centered on the map and the place he wants to go is entered, if no place is entered in this direction, the prices of the fuel stations and their products within a hundred kilometers of each direction will be seen on the map.
 
 # **2.3 Overview Requirements**
-> 
-- To use this website, users must have access to a computer, Tablet or a phone and those devices to the Internet.
+
+> - To use this website, users must have access to a computer, Tablet or a phone and those devices to the Internet.
 - Users do not need to be registered to enter the site.
 - In order to use this site in the most effective way, the user must know English.
 - The user's location information must be turned on when using the site and must allow sharing this location information with the site.
@@ -40,8 +40,8 @@ If the user does not mark any brand, it will be considered that all brands have 
 - The user can select the preferred brand
 
 # **2.4 Constraints**
->
-- The accessibility and usability of websites and web applications for older people are not exist
+
+> - The accessibility and usability of websites and web applications for older people are not exist
 - For the people who has hearing or vision declines, there are no transcripts, captions, and low background sound.
 - Updating of fuel prices with instant change in data warehouses of rapid current change.
 
