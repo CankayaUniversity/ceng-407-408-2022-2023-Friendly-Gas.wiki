@@ -35,15 +35,15 @@ If the user does not mark any brand, it will be considered that all brands have 
 - Users do not need to be registered to enter the site.
 - In order to use this site in the most effective way, the user must know English.
 - The user's location information must be turned on when using the site and must allow sharing this location information with the site.
-- the user must enter the address of the place they want to go to the site
-- user can select fuel type
-- the user can select the preferred brand
+- The user must enter the address of the place they want to go to the site
+- User can select fuel type
+- The user can select the preferred brand
 
 # **2.4 Constraints**
 >
-- the accessibility and usability of websites and web applications for older people are not exist
-- for the people who has hearing or vision declines, there are no transcripts, captions, and low background sound.
-- updating of fuel prices with instant change in data warehouses of rapid current change.
+- The accessibility and usability of websites and web applications for older people are not exist
+- For the people who has hearing or vision declines, there are no transcripts, captions, and low background sound.
+- Updating of fuel prices with instant change in data warehouses of rapid current change.
 
 
 ***
