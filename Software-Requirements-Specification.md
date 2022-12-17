@@ -90,7 +90,7 @@ GOOGLE API | Represents Google data.
 
 # **3.2.2.1 General Use Case Diagram**
 
-![Ekran Resmi 2022-12-17 17 35 52](https://user-images.githubusercontent.com/116163609/208247194-58132f07-dc50-484f-a151-b6d9efef78ed.png)
+![Ekran Resmi 2022-12-17 20 24 07](https://user-images.githubusercontent.com/59182323/208253923-6eb24a47-2715-4090-a22c-c426989d269f.png)
 
 # **3.2.2.1 Location Use Case Diagram**
 
