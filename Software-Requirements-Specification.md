@@ -112,3 +112,19 @@ GOOGLE API | Represents Google data.
 
 # **3.2.3.4 Google API**
 ![Ekran Resmi 2022-12-10 19 39 57](https://user-images.githubusercontent.com/59182323/206865518-83f599bf-6183-4481-a9ee-0428d221e3d0.png)
+
+# **3.2.3.5 Device**
+
+![Ekran Resmi 2022-12-17 20 08 33](https://user-images.githubusercontent.com/59182323/208253411-1ec19d9b-3995-4d32-ab65-655b33c1bf4c.png)
+
+# **3.2.3.6 Select Brand**
+
+![Ekran Resmi 2022-12-17 20 09 03](https://user-images.githubusercontent.com/59182323/208253426-e309665d-8413-4dc3-8cae-265191eab02b.png)
+
+# **3.2.3.7 Filter**
+
+![Ekran Resmi 2022-12-17 20 09 28](https://user-images.githubusercontent.com/59182323/208253439-4d1430e5-6eb7-4bd1-87a6-9b55c5ae7f79.png)
+
+# **3.2.3.8 Select Fuel Type**
+
+![Ekran Resmi 2022-12-17 20 10 13](https://user-images.githubusercontent.com/59182323/208253462-62e8337b-eed2-4abc-8578-d120950fec29.png)
