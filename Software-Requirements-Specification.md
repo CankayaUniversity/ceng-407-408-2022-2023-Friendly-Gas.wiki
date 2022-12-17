@@ -71,20 +71,34 @@
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
-xmlns="http://www.w3.org/TR/REC-html40">
+xmlns="http://www.w3.org/TR/REC-html40"><p class="MsoNormal" style="margin: 0cm; font-size: medium; font-family: Calibri, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;"><o:p> </o:p></p>
 
 USE CASE TITLE | DESCRIPTION
 -- | --
 MAPS | Represents google map.
+DEVICE | Represents the device that the user will access the website.
+SELECT BRAND | It contains the brand from which the user will buy the gasoline.
+FILTER | It helps the user to select the gasoline type and brand.
+SELECT FUEL TYPE | It contains the types of gasoline that the user will choose.
 LOCATION INFO | Represents the location of the user.
 GAS INFO | Represents gas prices and location of petrol stations.
 GOOGLE API | Represents Google data.
 
-</html>
+<p class="MsoNormal" style="margin: 0cm; font-size: medium; font-family: Calibri, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;"><o:p> </o:p></p></html>
 
-# **3.2.2 Use Case Diagram**
+# **3.2.2. Use Case Diagram**
+
+# **3.2.2.1 General Use Case Diagram**
 
 ![Ekran Resmi 2022-12-17 17 35 52](https://user-images.githubusercontent.com/116163609/208247194-58132f07-dc50-484f-a151-b6d9efef78ed.png)
+
+# **3.2.2.1 Location Use Case Diagram**
+
+![Ekran Resmi 2022-12-17 17 53 27](https://user-images.githubusercontent.com/116163609/208250866-0ce0a2fe-1e12-47fd-8d36-72f525e44315.png)
+
+# **3.2.2.1 Filter Use Case Diagram**
+
+![Ekran Resmi 2022-12-17 19 01 15](https://user-images.githubusercontent.com/116163609/208250883-444d1879-9729-4614-96de-b8072633d963.png)
 
 # **3.2.3 Use Cases**
 # **3.2.3.1 Maps**
