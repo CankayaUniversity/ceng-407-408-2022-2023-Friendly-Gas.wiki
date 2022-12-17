@@ -84,7 +84,7 @@ GOOGLE API | Represents Google data.
 
 # **3.2.2 Use Case Diagram**
 
-![Ekran Resmi 2022-12-10 19 24 21](https://user-images.githubusercontent.com/59182323/206864910-faab16d2-26d0-48ea-a20b-34dc3139b097.png)
+![Ekran Resmi 2022-12-17 17 35 52](https://user-images.githubusercontent.com/116163609/208247194-58132f07-dc50-484f-a151-b6d9efef78ed.png)
 
 # **3.2.3 Use Cases**
 # **3.2.3.1 Maps**
