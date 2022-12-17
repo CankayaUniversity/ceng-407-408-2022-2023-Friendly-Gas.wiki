@@ -73,7 +73,7 @@ xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
 
-> USE CASE TITLE | DESCRIPTION
+USE CASE TITLE | DESCRIPTION
 -- | --
 MAPS | Represents google map.
 LOCATION INFO | Represents the location of the user.
