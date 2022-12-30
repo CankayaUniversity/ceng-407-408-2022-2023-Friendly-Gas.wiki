@@ -1,3 +1,12 @@
+# **1. INTRODUCTION**
+
+***
+
+# **2. ARCHITECTURE DESIGN**
+
+***
+
+
 # **3. USE CASE REALIZATION**
 
 ***
