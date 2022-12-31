@@ -10,6 +10,12 @@
 
 ***
 
+**2.1.1. CLASS DIAGRAM**
+
+***
+![Blank diagram](https://user-images.githubusercontent.com/116163609/210136907-6bcbf548-eb85-4943-9d4e-bfbae30bc818.png)
+
+
 **2.2. ARCHITECTURE DESIGN OF APPLICATION**
 
 ***
