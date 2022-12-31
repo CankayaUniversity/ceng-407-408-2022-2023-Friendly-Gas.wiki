@@ -90,8 +90,7 @@ On this page, the user can select the type of gas and brand of gas station.
 
 **2.3. Activity Diagram**
 
-![Blank diagram (1)](https://user-images.githubusercontent.com/74159943/210140128-8faa88df-7e07-423b-ba56-82a8790c372f.png)
-
+![image](https://user-images.githubusercontent.com/74159943/210140223-5783b7f4-24b5-4bff-8e1c-29659dcc3016.png)
 
 
 # **3. USE CASE REALIZATION**
