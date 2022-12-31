@@ -88,6 +88,11 @@ On this page, the user can select the type of gas and brand of gas station.
 
 >Post Condition: None
 
+**2.3. Activity Diagram**
+
+![Blank diagram (1)](https://user-images.githubusercontent.com/74159943/210140128-8faa88df-7e07-423b-ba56-82a8790c372f.png)
+
+
 
 # **3. USE CASE REALIZATION**
 
