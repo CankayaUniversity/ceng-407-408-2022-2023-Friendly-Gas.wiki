@@ -1,6 +1,11 @@
 # **1. INTRODUCTION**
 
 ***
+# **1.1. PURPOSE**
+> These files includes informations about how to create a new application with the collaboration of google maps and how to use navigation in your application and using that with full efficiency and this project have informations about the how can you pull informations on the other websites and how can you process the data and using it for your own application with a process of data and constantly updating the data’s values.
+***
+# **1.1.1. SCOPE OF THE PROJECT**
+> The purpose of our project’s SDD documents is to explaining and giving detailed information about the main things and keywords which we will use to build our project and knowledge about how we will applicate them together.The more detail about will be given in the Glossary part.
 
 # **2. ARCHITECTURE DESIGN**
 
