@@ -6,7 +6,10 @@
 ***
 # **1.1.1. SCOPE OF THE PROJECT**
 > The purpose of our project’s SDD documents is to explaining and giving detailed information about the main things and keywords which we will use to build our project and knowledge about how we will applicate them together.The more detail about will be given in the Glossary part.
+***
+# **1.1.2. GLOSSARY**
 
+***
 # **2. ARCHITECTURE DESIGN**
 
 ***
