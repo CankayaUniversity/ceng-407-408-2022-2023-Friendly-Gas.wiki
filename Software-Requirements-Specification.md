@@ -2,10 +2,11 @@
 
 ***
 # **1.1. PURPOSE**
+> These documents for SRS explains how can you implement the datas which you will take from another websites and Google API for the map and navigation.What are the beyond on this implementation action and which software requirements we will need for the implement these datas and informations for our project.After all these actions how can we meet that informations and the service we want  to give the customers and requirements for this meeting.
 
 ***
 # **1.1.1. SCOPE OF THE PROJECT**
-
+> The goal of this project is giving people a chance to do travel with a cheaper opportunities or if they want better opportunities , changes for the every person needs.With this goal we want the achieve the most reliable economic situations before they starting to travel and how much are they gonna spent on this travel and how can we take this price to a lowest price or a better quality and most higher price however the customers want.Our application just shows the different options for our customers and there is only thing left for our customers just picking the route.
 ***
 # **1.1.2. GLOSSARY**
 
