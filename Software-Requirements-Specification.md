@@ -1,6 +1,15 @@
 # **1. INTRODUCTION**
 
 ***
+# **1.1. PURPOSE**
+
+***
+# **1.1.1. SCOPE OF THE PROJECT**
+
+***
+# **1.1.2. GLOSSARY**
+
+***
 
 # **2. OVERALL DESCRIPTION**
 
