@@ -9,6 +9,20 @@
 ***
 # **1.1.2. GLOSSARY**
 
+
+
+TERM | DEFINITION
+-- | --
+Navigation | Navigation is the system that enables us to reach the destination in the shortest and fastest way. Thus, even if we have never been to an address before, we can easily reach an address without asking for the address and without getting lost.
+GOOGLE API | The Google Ads API lets developers build applications that interact directly with the Google Ads server. With these applications, advertisers and third parties can more efficiently and creatively manage their large or complex Google Ads accounts and campaigns.
+Gas Types | We typically see three types of gas at your local gas station. They're distinguished by their octane rating, which serves as a measure of a fuel’s stability. The higher the octane rating, the greater the pressure the fuel can withstand.
+Gas Brands | Gas brands is a term for different supplier for the gas types and these suppliers prices or gas types can be different about the places where gas stations are or  where they can supply their gas.
+FAQ | List of questions that people often ask about a particular product or site on the internet and the answers to the questions.
+
+
+
+
+
 ***
 # **2. ARCHITECTURE DESIGN**
 
