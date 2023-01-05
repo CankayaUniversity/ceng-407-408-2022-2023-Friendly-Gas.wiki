@@ -132,3 +132,6 @@ On this page, the user can select the type of gas and brand of gas station.
 ***
 
 >   GUI design represents the link between the actors and the system. There are three subsystems in GUI design. These are Main Page, Gas Page and Frequently Asked Questions. Main Page is the first page that the user will reach and its content includes general information of our site. Our Gas Page is the page that will help users find the most suitable gasoline they can buy on the route they go. In the Frequently Asked Questions, it is the page where users can find answers to questions that may be asked.
+**4.REFERENCE **
+
+***
