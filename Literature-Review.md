@@ -16,8 +16,24 @@
 
 1.1 **Relationship Between User Interface And User**
 
-> Today, people interact directly with computers. Human-computer interaction (HCI) is a scientifically studied area. HCI requires many different fields of science (computer, ergonomics, psychology, mechanics, graphic and social) to work together. When users interact with a computer system, they do so via a user interface (UI). On user interface, Stone et al [1], has studied this issue in detail. Computers occupy a very large place in our daily life. Computer applications are used almost every day in some way, either by us or by systems for us. The user interface is the part of the computer system with which the user interacts.
-The user interface and ways of interacting with computer-based systems differ depending on the systems and purposes for which they are used. For example, digital watches often have buttons that users use. With these buttons, it is possible to set the time or use the stopwatch feature. with the screens of ovens used in kitchens today. There are digital display or touch keys used to set the cooking time. while interacting with computers such as screen, keyboard and mouse devices are used that allow interaction to take place. So each user interface is different. Depending on the design of the interface, each of these systems can be easy or difficult to use for users. Stone et al [1] regarding the user interface will be examined in detail and the developments and information in this field will be obtained..
+> People now work with computers directly. A field of science called human-computer 
+interaction (HCI) is undergoing research. HCI calls for the collaboration of numerous 
+scientific disciplines (computer, ergonomics, psychology, mechanical, graphic, and 
+social). A user interface is how users communicate with a computer system (UI). 
+Stone et al. [1] have conducted a thorough study on user interface. In our daily lives, 
+computers play a very significant role. Almost every day, either by us or by systems 
+for us, we use computer apps in some capacity. The component of the computer 
+system that the user interacts with is called the user interface. Depending on the 
+systems and purposes for which they are employed, computer-based systems have 
+different user interfaces and methods of interaction. For instance, consumers 
+frequently press buttons on digital timepieces. These buttons allow you to set the time 
+or activate the stopwatch function. with the oven screens used in modern kitchens. The 
+cooking time can be set via touch controls or a digital display. When working with 
+computers, tools like the keyboard and mouse are utilized to facilitate interaction. 
+Therefore, each user interface is unique. Every one of these technologies can either be 
+simple or complex for consumers to use, depending on how the interface is designed. 
+The user interface described by Stone et al. [1] will be closely evaluated, and 
+information on new advancements and research in this area will be gathered.
 
 1.2 **Minimum User Interference**
 
