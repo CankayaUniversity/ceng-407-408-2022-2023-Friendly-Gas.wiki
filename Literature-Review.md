@@ -37,8 +37,18 @@ information on new advancements and research in this area will be gathered.
 
 1.2 **Minimum User Interference**
 
-> When it comes to Principles of Universal Design, many different issues may come to mind, but in this regard, the points specified by Butler [2] will be taken into consideration. When we mansion about The Principles of Universal Design; The design should be convenient and saleable for people with different abilities. The design should accommodate a wide range of individual preferences and capabilities. The use of the design should be easy to understand, regardless of the user's experience, knowledge, language skills or current concentration level. The design should be able to effectively convey the necessary information to the user, regardless of the ambient conditions or the sensory abilities of the user. The design should minimize the dangers and negative consequences of accidental or undesirable actions. The design should be able to be used efficiently and comfortably with minimal fatigue.
-Regardless of the body size, posture or mobility of the user, the appropriate size and space should be provided for approach, access, manipulation and use [1].
+> Numerous concerns may arise when discussing the Principles of Universal Design, 
+however in this case, Butler's [2] points will be taken into account. The design should 
+be practical and appealing to people of various abilities, according to The Principles of 
+Universal Design. A wide range of individual preferences and capabilities should be 
+supported by the design. Regardless of the user's background, education, linguistic 
+abilities, or degree of focus right now, the design should be simple to use. Regardless 
+of the user's sensory capabilities or the surrounding environment, the design should be 
+able to effectively communicate the required information to the user. The design 
+should reduce the risks and unfavorable effects of unintentional or unwanted acts. It 
+should be possible to utilize the design effectively, comfortably, and with little fatigue. 
+The proper size and space should be provided for approach, access, manipulation, and 
+use regardless of the user's body size, posture, or mobility [1].
 
 2. **LOCATION INFORMATION**
 
