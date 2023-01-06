@@ -52,10 +52,39 @@ use regardless of the user's body size, posture, or mobility [1].
 
 2. **LOCATION INFORMATION**
 
-> Global Positioning System (GPS) is the network of satellites orbitting the earth, transmitting signals from which latitude and longitude can be obtained with GPS units. With the advent of the global positioning system (GPS), determining the location of almost any object on the earth's surface has become relatively simple and straightforward. Erle et al [3] in their books on electronic cartography, they have examined the geographic positioning system in particular in detail. GPS technology consists of a constellation of twenty-four satellites orbiting the earth, located in different positions and constantly transmitting time signals.
-To determine the position of any object on Earth, earth-based GPS units (e.g. Mobile devices, car navigation systems, mobile phones) receive signals from at least three of these twenty-four satellites in orbit around the earth and determine the location by using the method of triangulating this information. Any type of system that uses GPS uses the geographic coordinate system (GCS) to determine its location. The GPS system was originally developed by the United States Department of Defense for military purposes, but later GPS became a wide variety of commercial and scientific uses and moved away from purely military use.
-Campbell et al [4] In his work on Geographic Information Systems, he examined the use of this issue in web-based pages. The spread of GIS and the popularity of online mapping tools and applications show the explanations about maps and map usage and the change it brings with it. When evaluated in this context, the increase in the spread and use of dynamic maps emerges as a topic worth investigating. Dynamic maps are simply interchangeable or interactive representations of the earth, if one wishes to express them in basic terms. Given the prevalence of dynamic mapping, it refers more to how maps are used and delivered to the map user today than to the content of the map. Both reference maps and thematic maps can be dynamic in nature, and such maps may have become an integral component of any GIS. The key point about dynamic maps today is that not only GIS experts, but more and more people have access to such maps. Printed maps had features and elements that users could not or would not change, even if they wanted to.But unlike these printed maps, dynamic maps almost always encourage user interaction, and sometimes this interaction is mandatory.
-The interaction with the users can include changing the scale or visible area by zooming in or out, selecting which features or layers to include or remove from a map  or even starting and stopping a map animation.  Dynamic maps based on various GIS and Web technologies can take many forms.
+> The Global Positioning System (GPS) is a network of satellites in orbit around the 
+planet that transmits signals from which GPS devices may deduce latitude and 
+longitude. The global positioning system (GPS) has made it reasonably easy and 
+straightforward to locate practically any object on the surface of the globe. In their 
+publications on electronic mapping, Erle et al. [3] have carefully explored the global 
+positioning system in particular. A constellation of twenty-four satellites called the 
+GPS system orbits the planet in various locations and broadcasts time signals all the 
+time. Planet-based GPS devices (such as mobile devices, car navigation systems, and 
+
+mobile phones) receive signals from at least three of the twenty-four satellites in orbit 
+around the earth and use this information to triangulate the location of any object on 
+Earth to calculate its position. The geographic coordinate system (GCS) is used by all 
+GPS-enabled devices to pinpoint their exact location. The United States Department of 
+Defense created the GPS system initially for military use, but eventually GPS 
+expanded beyond exclusively military use to include a wide range of commercial and 
+scientific applications. Campbell and co. He looked at how to leverage this problem in 
+web-based pages in his work on Geographic Information Systems. The popularity of 
+online mapping tools and apps, as well as the growth of GIS, demonstrate the 
+explanations for maps, how they are used, and the changes they bring. When 
+considered in this perspective, the expansion and application of dynamic maps stand 
+out as a subject worth researching. If one wants to put it simply, dynamic maps are 
+just interchangeable or interactive representations of the earth. Given the popularity of 
+dynamic mapping, it relates more to the manner in which modern maps are given to 
+map users than to the content of the maps themselves. Reference and topical maps can 
+both be dynamic in nature, and these maps may now be an essential part of any GIS. 
+The main benefit of dynamic maps today is that they are available to more and more 
+people, not only GIS experts. Even if users wanted to, printed maps contained 
+characteristics and elements they could not or would not modify. Dynamic maps, 
+however, nearly always invite user participation, and in some cases this interaction is 
+required, in contrast to these printed maps. Users can interact with maps by zooming 
+in or out to change the scale or visible area, choosing which features or layers to add 
+or delete, or even beginning and stopping a map animation. Numerous GIS and Web 
+technologies can be used to create dynamic maps.
 
 2.1. **Need for Location Information**
 
