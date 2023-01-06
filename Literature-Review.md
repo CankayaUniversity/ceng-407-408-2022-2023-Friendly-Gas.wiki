@@ -60,7 +60,6 @@ publications on electronic mapping, Erle et al. [3] have carefully explored the 
 positioning system in particular. A constellation of twenty-four satellites called the 
 GPS system orbits the planet in various locations and broadcasts time signals all the 
 time. Planet-based GPS devices (such as mobile devices, car navigation systems, and 
-
 mobile phones) receive signals from at least three of the twenty-four satellites in orbit 
 around the earth and use this information to triangulate the location of any object on 
 Earth to calculate its position. The geographic coordinate system (GCS) is used by all 
