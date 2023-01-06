@@ -87,8 +87,29 @@ technologies can be used to create dynamic maps.
 
 2.1. **Need for Location Information**
 
-> Online route finding services, which are widely used today, have fundamentally revolutionized the task of plotting travel routes for users. Instead of annoying users in a boring and perhaps wrong way, it easily explains directions to their location via phone or email. In such matters, the driver of the car connected to the Internet can simply not only look at it, but also create his route. The purely practical utility of such a tool has been the main driving force behind the development of most online, consumer-oriented mapping services. Practical utility is the main driving force in this area. However, in mapping and the use of this mapping, the facts are a little different. It is extremely difficult to give all the details on the map on the route created to go from one point to another point.  Roads and their names and information about them carries special importance in traditional mapping within the scope of information that can travel, whereas in digital mapping in a moving vehicle speeding in the background and it will not be easy to read the articles. In contrast, when online maps are examined, we come across every detail of a route, the fact that it is often put on the wrong scale. this means that shorter extensions at the beginning and end of a route are often lost compared to longer extensions in the middle.  
-In addition, it follows the traditional "road atlas" paradigm. online map services, the map of which may be relevant when planning a route, in this way, the situation of adding all kinds of information in route planning is even worse than useless. Nowadays, drivers of cars are usually the same person who looks at the map and studies navigation at the same time. In this case, the driver of the car needs to take a brief look at the planned map and then continue driving. It will create a danger for the driver to look at the map prepared for a long time.
+> Online route finding services, which are widely used today, have fundamentally 
+revolutionized the task of plotting travel routes for users. Instead of annoying users in 
+a boring and perhaps wrong way, it easily explains directions to their location via 
+phone or email. In such matters, the driver of the car connected to the Internet can 
+simply not only look at it, but also create his route. The purely practical utility of such 
+a tool has been the main driving force behind the development of most online, 
+consumer-oriented mapping services. Practical utility is the main driving force in this 
+area. However, in mapping and the use of this mapping, the facts are a little different. 
+It is extremely difficult to give all the details on the map on the route created to go 
+from one point to another point. Roads and their names and information about them 
+carries special importance in traditional mapping within the scope of information that 
+can travel, whereas in digital mapping in a moving vehicle speeding in the background 
+and it will not be easy to read the articles. In contrast, when online maps are examined, 
+we come across every detail of a route, the fact that it is often put on the wrong scale. 
+this means that shorter extensions at the beginning and end of a route are often lost 
+compared to longer extensions in the middle.
+In addition, it follows the traditional "road atlas" paradigm. online map services, the 
+map of which may be relevant when planning a route, in this way, the situation of 
+adding all kinds of information in route planning is even worse than useless. 
+Nowadays, drivers of cars are usually the same person who looks at the map and 
+studies navigation at the same time. In this case, the driver of the car needs to take a 
+brief look at the planned map and then continue driving. It will create a danger for the 
+driver to look at the map prepared for a long time.
 
 2.2 **Workplace Information of Fixed Places**
 
