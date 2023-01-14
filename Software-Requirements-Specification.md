@@ -149,3 +149,13 @@ GOOGLE API | Represents Google data.
 # **3.2.3.8 Select Fuel Type**
 
 ![Ekran Resmi 2022-12-17 20 10 13](https://user-images.githubusercontent.com/59182323/208253462-62e8337b-eed2-4abc-8578-d120950fec29.png)
+
+# **4.REFERENCE**
+
+***
+
+[1] https://support.google.com/google-ads/answer/2375503?hl=en#:~:text=The%20Google%20Ads%20Application%20Programming,savvy%20advertisers%20and%20third%20parties
+
+[2] https://www.basarsoft.com.tr/en/what-is-navigation/
+
+[3] [Erle, S., Gibson, R., & Walsh, J. (2005). Mapping hacks: tips & tools for electronic cartography. " O'Reilly Media, Inc.".p59](https://www.chase.com/personal/auto/education/maintenance/types-of-gas-for-cars)
