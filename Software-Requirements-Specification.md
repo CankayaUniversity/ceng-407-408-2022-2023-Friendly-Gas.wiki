@@ -113,11 +113,11 @@ GOOGLE API | Represents Google data.
 
 ![Ekran Resmi 2022-12-17 20 24 07](https://user-images.githubusercontent.com/59182323/208253923-6eb24a47-2715-4090-a22c-c426989d269f.png)
 
-# **3.2.2.1 Location Use Case Diagram**
+# **3.2.2.2 Location Use Case Diagram**
 
 ![Ekran Resmi 2022-12-17 17 53 27](https://user-images.githubusercontent.com/116163609/208250866-0ce0a2fe-1e12-47fd-8d36-72f525e44315.png)
 
-# **3.2.2.1 Filter Use Case Diagram**
+# **3.2.2.3 Filter Use Case Diagram**
 
 ![Ekran Resmi 2022-12-17 19 01 15](https://user-images.githubusercontent.com/116163609/208250883-444d1879-9729-4614-96de-b8072633d963.png)
 
