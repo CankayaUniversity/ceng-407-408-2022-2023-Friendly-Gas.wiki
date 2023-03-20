@@ -16,7 +16,6 @@ Our project is a web site about gas. Gas is one of the most using thing in our a
 * [Sertan Umut Gürel ](https://github.com/Sumtgrl)
 * [Atakan Taner Gül](https://github.com/atakantgl)
 * [Tonguç Berat Özel](https://github.com/tongucozel)
-* [Selin Deniz](https://github.com/SelinDD)
 * [Atakan Göknar](https://github.com/atakangoknar)
 
 ### **DOCUMENTATION** 
