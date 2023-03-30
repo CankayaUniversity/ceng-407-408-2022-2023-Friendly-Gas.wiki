@@ -134,43 +134,14 @@ driver to look at the map prepared for a long time.
 ### **TOOLS**
 
 ***
-1. **REACT**
+1. **PHP**
 
-> The most popular JavaScript library for UI development is React. Facebook created the tool's components, which were then made available as open source JavaScript in 2013. Large corporations like Netflix, American Express, WhatsApp, and Instagram use the simple-to-use application React. The technology, which focuses on effectively accomplishing UI chores, is simple to understand after a few days of use.
+> PHP is a web-based, open-source programming language that is widely used today. It is especially used for developing web applications and creating dynamic web pages. PHP runs on the server side and can be embedded in HTML. The language, which can be used for PHP sites and PHP programs, is still under development and can be downloaded quite simply.
 
-1.1. **WHAT IS THE REACT?** 
+2. **JAVASCRIPT-HTML-CSS**
 
-> The concept was introduced by XHP in 2011, and 6 months later the React tool was made public. By gaining popularity day by day, it has grown to become one of the most popular libraries today. The library has outperformed rivals like Angular and Vue JS, which are also used to build SPA. In contrast to this, it also takes care of the hidden components of websites by offering database and form validation. 
+> JavaScript is a programming language that developers use to create interactive web pages. From refreshing social media feeds to displaying animations and interactive maps, JavaScript functions can improve a website user's experience. Where HTML and CSS are lacking, JavaScript provides us with the necessary facilities.
 
-> JavaScript or JSX can be used to create React applications, but JSX is typically preferred. This is because creating user interfaces in JavaScript is more challenging. React, a component-based front-end toolkit in charge of the application's view layer, offers developers many benefits.
-2. **JAVA**
-> Java was created by Sun Microsystems and initially made available in 1995. Java is an object-oriented, class-based programming language with many applications. Java is a programming language that may be used to create and run applications. The end user can also get Java for free and use it to run software.
- 
-2.1 **WHAT DOES JAVA DO?**
-> The data that is currently available estimates that there are around 9 million Java developers worldwide. It is possible to develop practically any type of network application using this programming language. In this manner, Java develops becoming a universal standard for the creation and dissemination of games, web-based content, mobile and embedded applications, and corporate software. Java allows for the rapid development and simple deployment of applications and services. 
-
-> Today, Java is utilized across a wide range of devices, including laptops, servers, supercomputers, mobile phones, gaming consoles, and the Internet. The usage statistics for Java are provided below, and using this data, we can also respond to the question of what Java is beneficial for:
-
-
-> * 97% of corporate desktops have Java
-
-> * There are 9 million Java developers worldwide
-
-> * It is among the first choices of application developers.
-
-> * It's on nearly 3 billion mobile phones
-
-> * 5 billion Java cards are used
-
-> * Used on 125 million TVs
-
-> * Top 5 OEMs using Java ME
-
-> * All Blu-ray disc players use Java
-
-### **REFERANCES**
-
-***
 
 [1] Stone, D., Jarrett, C., Woodroffe, M., & Minocha, S. (2005). User interface design and evaluation. Elsevier.p34
 
@@ -190,10 +161,7 @@ driver to look at the map prepared for a long time.
 
 [9] www.geico.com/save/local-gas-prices/
 
-[10] www.alastyr.com/blog/react-nedir-react-nasil-calisir/
 
-[11] veriakademi.com/java-ne-ise-yarar
 
-[12] www.webtekno.com/java-nedir-ne-ise-yarar-h121102.html
 
 
