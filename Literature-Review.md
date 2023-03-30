@@ -161,6 +161,9 @@ driver to look at the map prepared for a long time.
 
 [9] www.geico.com/save/local-gas-prices/
 
+[10] https://aws.amazon.com/tr/what-is/javascript/
+
+[11] https://www.pomelosoft.com/blog/php-nedir-nasil-kullanilir
 
 
 
