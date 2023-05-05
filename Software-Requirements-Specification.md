@@ -121,6 +121,20 @@ GOOGLE API | Represents Google data.
 
 ![Ekran Resmi 2022-12-17 19 01 15](https://user-images.githubusercontent.com/116163609/208250883-444d1879-9729-4614-96de-b8072633d963.png)
 
+# **3.2.2.4 Admin Use Case Diagram**
+
+<img width="1195" alt="Ekran Resmi 2023-05-05 20 07 48" src="https://user-images.githubusercontent.com/116163609/236522412-21c36566-978c-420a-a033-6d9a21ceac73.png">
+
+# **3.2.2.5 Login Use Case Diagram**
+
+<img width="1207" alt="Ekran Resmi 2023-05-05 20 10 33" src="https://user-images.githubusercontent.com/116163609/236522725-d1123f8b-ce1a-4e6d-bebb-8646c6a81269.png">
+
+
+# **3.2.2.6 FAQ Use Case Diagram**
+
+<img width="1207" alt="Ekran Resmi 2023-05-05 20 12 19" src="https://user-images.githubusercontent.com/116163609/236523035-24f62ce7-8d4e-4207-9471-9cb2c00d7d8d.png">
+
+
 # **3.2.3 Use Cases**
 # **3.2.3.1 Maps**
 ![Ekran Resmi 2022-12-10 19 35 57](https://user-images.githubusercontent.com/59182323/206865348-76eeffff-027e-4779-8738-4b1e286b7cfa.png)
