@@ -104,6 +104,8 @@ SELECT FUEL TYPE | It contains the types of gasoline that the user will choose.
 LOCATION INFO | Represents the location of the user.
 GAS INFO | Represents gas prices and location of petrol stations.
 GOOGLE API | Represents Google data.
+FAQ | Represents the values ​​of frequently asked questions.
+LOGIN | Represents the login process of the admin page.
 
 <p class="MsoNormal" style="margin: 0cm; font-size: medium; font-family: Calibri, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;"><o:p> </o:p></p></html>
 
@@ -163,6 +165,14 @@ GOOGLE API | Represents Google data.
 # **3.2.3.8 Select Fuel Type**
 
 ![Ekran Resmi 2022-12-17 20 10 13](https://user-images.githubusercontent.com/59182323/208253462-62e8337b-eed2-4abc-8578-d120950fec29.png)
+
+# **3.2.3.9 FAQ**
+
+<img width="484" alt="Ekran Resmi 2023-05-05 20 34 00" src="https://user-images.githubusercontent.com/116163609/236527176-d3736f92-285b-43c0-9ebe-8bcc42058b3b.png">
+
+# **3.2.3.10 LOGIN**
+
+<img width="484" alt="Ekran Resmi 2023-05-05 20 39 26" src="https://user-images.githubusercontent.com/116163609/236528163-81c8ac85-4f85-45c4-8bd0-c8b998ab12ad.png">
 
 # **4.REFERENCE**
 
